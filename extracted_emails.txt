@@ -1,0 +1,10 @@
+sumit.kumar01@example.com
+contact.team02@example.com
+hr.department03@example.com
+support.service04@example.com
+info.company05@example.com
+careers.office06@example.com
+training.center07@example.com
+admissions.help08@example.com
+feedback.desk09@example.com
+enquiries.office10@example.com

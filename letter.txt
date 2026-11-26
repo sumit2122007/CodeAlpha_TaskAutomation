@@ -1,0 +1,21 @@
+FORMAL LETTER
+Date: 22 November 2026
+To,
+The Manager
+ABC Technologies
+Agra, Uttar Pradesh
+Subject: Request for Internship Opportunity
+Respected Sir/Madam,
+I am writing to express my interest in an internship opportunity at your organization. I have basic knowledge
+of HTML, CSS, JavaScript, Python, and Django, and I would like to improve my practical skills by working
+with your team.
+I would be grateful if you could consider my application and share any available internship details. Thank you
+for your time and consideration.
+Yours faithfully,
+Sumit Kumar
+EMAIL ADDRESSES
+1. sumit.kumar01@example.com    2. contact.team02@example.com    3. hr.department03@example.com
+4. support.service04@example.com    5. info.company05@example.com
+6. careers.office06@example.com    7. training.center07@example.com
+8. admissions.help08@example.com    9. feedback.desk09@example.com
+10. enquiries.office10@example.com
