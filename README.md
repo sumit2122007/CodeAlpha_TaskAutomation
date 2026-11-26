@@ -10,4 +10,4 @@ A Python automation script built as **Task** for the **CodeAlpha Python Programm
 
 ## How to Run
 ```bash
-python "email tracker.py"
+python "email_tracker.py"
